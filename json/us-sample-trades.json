@@ -241,7 +241,7 @@
       "symbol": "NVDL",
       "price": 17.50,
       "quantity": 7,
-      "date": "2026-11-12 23:21:00",
+      "date": "2026-11-23 23:21:00",
       "fee": 0,
       "platform": "Charles Schwab"
     }
@@ -664,6 +664,15 @@
       "price": 0.38,
       "quantity": 400,
       "date": "2026-12-11 23:05:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "OLOX",
+      "price": 0.2243,
+      "quantity": 400,
+      "date": "2026-12-16 02:15:00",
       "fee": 0,
       "platform": "Charles Schwab"
     }
