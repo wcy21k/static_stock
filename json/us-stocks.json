@@ -704,8 +704,8 @@
     "type": "US"
   },
   {
-    "symbol": "INVV",
-    "quoteCode": "usINVV",
+    "symbol": "INVVQ",
+    "quoteCode": "usINVVQ",
     "name": "Innventure, Inc.",
     "subtitle": "Innventure, Inc.",
     "logoUrls": [
@@ -763,14 +763,14 @@
     "type": "US"
   },
   {
-    "symbol": "PLCE",
-    "quoteCode": "usPLCE",
+    "symbol": "PLCEQ",
+    "quoteCode": "usPLCEQ",
     "name": "Children's Place, Inc. (The)",
     "subtitle": "Children's Place, Inc. (The)",
     "logoUrls": [
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/plceq.svg"
     ],
-    "fallbackText": "PLCE",
+    "fallbackText": "PLCEQ",
     "tracking": false,
     "type": "US"
   },
