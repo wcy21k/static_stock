@@ -56,43 +56,6 @@
     "type": "US"
   },
   {
-    "symbol": "SOXX",
-    "quoteCode": "usSOXX",
-    "name": "半导体ETF",
-    "subtitle": "iShares Semiconductor ETF",
-    "logoUrls": [
-      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/ishares.svg"
-    ],
-    "fallbackText": "SOXX",
-    "type": "US",
-    "bullBearETFs": [
-      "SOXL",
-      "SOXS"
-    ]
-  },
-  {
-    "symbol": "SOXL",
-    "quoteCode": "usSOXL",
-    "name": "三倍做多SOXX",
-    "subtitle": "Direxion Daily Semicondct Bull 3X ETF",
-    "logoUrls": [
-      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/2x_mu.svg"
-    ],
-    "fallbackText": "SOXL",
-    "type": "US"
-  },
-  {
-    "symbol": "SOXS",
-    "quoteCode": "usSOXS",
-    "name": "三倍做空SOXX",
-    "subtitle": "Direxion Daily Semicondct Bear 3X ETF",
-    "logoUrls": [
-      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/2x_mu.svg"
-    ],
-    "fallbackText": "SOXS",
-    "type": "US"
-  },
-  {
     "symbol": "SKHY",
     "quoteCode": "usSKHY",
     "name": "SK Hynix",
@@ -285,6 +248,43 @@
       "https://logo.clearbit.com/tsmc.com"
     ],
     "fallbackText": "TS",
+    "type": "US"
+  },
+  {
+    "symbol": "SOXX",
+    "quoteCode": "usSOXX",
+    "name": "半导体ETF",
+    "subtitle": "iShares Semiconductor ETF",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/ishares.svg"
+    ],
+    "fallbackText": "SOXX",
+    "type": "US",
+    "bullBearETFs": [
+      "SOXL",
+      "SOXS"
+    ]
+  },
+  {
+    "symbol": "SOXL",
+    "quoteCode": "usSOXL",
+    "name": "三倍做多SOXX",
+    "subtitle": "Direxion Daily Semicondct Bull 3X ETF",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/2x_mu.svg"
+    ],
+    "fallbackText": "SOXL",
+    "type": "US"
+  },
+  {
+    "symbol": "SOXS",
+    "quoteCode": "usSOXS",
+    "name": "三倍做空SOXX",
+    "subtitle": "Direxion Daily Semicondct Bear 3X ETF",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/2x_mu.svg"
+    ],
+    "fallbackText": "SOXS",
     "type": "US"
   },
   {
