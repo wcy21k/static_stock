@@ -634,8 +634,8 @@
   {
     "symbol": "BZAI",
     "quoteCode": "usBZAI",
-    "name": "BZAI",
-    "subtitle": "BZAI",
+    "name": "Blaize Holdings, Inc.",
+    "subtitle": "Blaize Holdings, Inc.",
     "logoUrls": [
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/bzai.svg"
     ],
@@ -646,8 +646,8 @@
   {
     "symbol": "GNLN",
     "quoteCode": "usGNLN",
-    "name": "GNLN",
-    "subtitle": "GNLN",
+    "name": "Greenlane Holdings, Inc.",
+    "subtitle": "Greenlane Holdings, Inc.",
     "logoUrls": [
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/gnln.svg"
     ],
@@ -658,8 +658,8 @@
   {
     "symbol": "SLNH",
     "quoteCode": "usSLNH",
-    "name": "SLNH",
-    "subtitle": "SLNH",
+    "name": "Soluna Holdings, Inc.",
+    "subtitle": "Soluna Holdings, Inc.",
     "logoUrls": [
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/slnh.svg"
     ],
@@ -670,8 +670,8 @@
   {
     "symbol": "AUID",
     "quoteCode": "usAUID",
-    "name": "AUID",
-    "subtitle": "AUID",
+    "name": "authID Inc.",
+    "subtitle": "authID Inc.",
     "logoUrls": [
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/auid.svg"
     ],
@@ -682,8 +682,8 @@
   {
     "symbol": "EVRL",
     "quoteCode": "usEVRL",
-    "name": "EVRL",
-    "subtitle": "EVRL",
+    "name": "Everli Global Holdings",
+    "subtitle": "Everli Global Holdings",
     "logoUrls": [
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/evrl.svg"
     ],
@@ -694,8 +694,8 @@
   {
     "symbol": "POLA",
     "quoteCode": "usPOLA",
-    "name": "POLA",
-    "subtitle": "POLA",
+    "name": "Polar Power, Inc.",
+    "subtitle": "Polar Power, Inc.",
     "logoUrls": [
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/pola.svg"
     ],
@@ -705,9 +705,9 @@
   },
   {
     "symbol": "INVVQ",
-    "quoteCode": "usINVVQ",
-    "name": "INVVQ",
-    "subtitle": "INVVQ",
+    "quoteCode": "usINVV",
+    "name": "Innventure, Inc.",
+    "subtitle": "Innventure, Inc.",
     "logoUrls": [
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/invvq.svg"
     ],
@@ -718,8 +718,8 @@
   {
     "symbol": "VGAS",
     "quoteCode": "usVGAS",
-    "name": "VGAS",
-    "subtitle": "VGAS",
+    "name": "Verde Clean Fuels, Inc.",
+    "subtitle": "Verde Clean Fuels, Inc.",
     "logoUrls": [
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/vgas.svg"
     ],
@@ -730,8 +730,8 @@
   {
     "symbol": "BENF",
     "quoteCode": "usBENF",
-    "name": "BENF",
-    "subtitle": "BENF",
+    "name": "Beneficient",
+    "subtitle": "Beneficient",
     "logoUrls": [
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/benf.svg"
     ],
@@ -764,7 +764,7 @@
   },
   {
     "symbol": "PLCEQ",
-    "quoteCode": "usPLCEQ",
+    "quoteCode": "usPLCE",
     "name": "Children's Place, Inc. (The)",
     "subtitle": "Children's Place, Inc. (The)",
     "logoUrls": [
