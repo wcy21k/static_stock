@@ -8,7 +8,11 @@
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/ant.png"
     ],
     "fallbackText": "ANT",
-    "type": "US"
+    "type": "US",
+    "bullBearETFs": [
+      "ANTO",
+      "ANDD"
+    ]
   },
   {
     "symbol": "ANTO",
@@ -39,7 +43,11 @@
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/ishares.svg"
     ],
     "fallbackText": "SOXX",
-    "type": "US"
+    "type": "US",
+    "bullBearETFs": [
+      "SOXL",
+      "SOXS"
+    ]
   },
   {
     "symbol": "SOXL",
@@ -251,7 +259,11 @@
       "https://logo.clearbit.com/sandisk.com"
     ],
     "fallbackText": "SD",
-    "type": "US"
+    "type": "US",
+    "bullBearETFs": [
+      "SNXX",
+      "SNDQ"
+    ]
   },
   {
     "symbol": "SNXX",
@@ -286,7 +298,10 @@
       "https://logo.clearbit.com/micron.com"
     ],
     "fallbackText": "MU",
-    "type": "US"
+    "type": "US",
+    "bullBearETFs": [
+      "MUU"
+    ]
   },
   {
     "symbol": "MUU",
@@ -320,7 +335,10 @@
       "https://logo.clearbit.com/amd.com"
     ],
     "fallbackText": "A",
-    "type": "US"
+    "type": "US",
+    "bullBearETFs": [
+      "DAMD"
+    ]
   },
   {
     "symbol": "DAMD",
@@ -342,7 +360,10 @@
       "https://baidu-finance.cdn.bcebos.com/imgs/logo/stocks/stock_us_LITE.svg"
     ],
     "fallbackText": "LITE",
-    "type": "US"
+    "type": "US",
+    "bullBearETFs": [
+      "LITX"
+    ]
   },
   {
     "symbol": "LITX",
