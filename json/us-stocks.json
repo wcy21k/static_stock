@@ -319,7 +319,33 @@
       "https://www.nvidia.com/favicon.ico",
       "https://logo.clearbit.com/nvidia.com"
     ],
-    "fallbackText": "N",
+    "fallbackText": "NVDA",
+    "bullBearETFs": [
+      "NVDL",
+      "NVD"
+    ],
+    "type": "US"
+  },
+  {
+    "symbol": "NVDL",
+    "quoteCode": "usNVDL",
+    "name": "2倍做多NVDA",
+    "subtitle": "2倍做多NVDA",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/nvdl.svg"
+    ],
+    "fallbackText": "NVDL",
+    "type": "US"
+  },
+  {
+    "symbol": "NVD",
+    "quoteCode": "usNVD",
+    "name": "2倍做空NVDA",
+    "subtitle": "2倍做空NVDA",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/nvdl.svg"
+    ],
+    "fallbackText": "NVD",
     "type": "US"
   },
   {
@@ -602,6 +628,209 @@
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/topp.svg"
     ],
     "fallbackText": "TOPP",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "BZAI",
+    "quoteCode": "usBZAI",
+    "name": "BZAI",
+    "subtitle": "BZAI",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/bzai.svg"
+    ],
+    "fallbackText": "BZAI",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "GNLN",
+    "quoteCode": "usGNLN",
+    "name": "GNLN",
+    "subtitle": "GNLN",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/gnln.svg"
+    ],
+    "fallbackText": "GNLN",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "SLNH",
+    "quoteCode": "usSLNH",
+    "name": "SLNH",
+    "subtitle": "SLNH",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/slnh.svg"
+    ],
+    "fallbackText": "SLNH",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "AUID",
+    "quoteCode": "usAUID",
+    "name": "AUID",
+    "subtitle": "AUID",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/auid.svg"
+    ],
+    "fallbackText": "AUID",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "EVRL",
+    "quoteCode": "usEVRL",
+    "name": "EVRL",
+    "subtitle": "EVRL",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/evrl.svg"
+    ],
+    "fallbackText": "EVRL",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "POLA",
+    "quoteCode": "usPOLA",
+    "name": "POLA",
+    "subtitle": "POLA",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/pola.svg"
+    ],
+    "fallbackText": "POLA",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "INVVQ",
+    "quoteCode": "usINVVQ",
+    "name": "INVVQ",
+    "subtitle": "INVVQ",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/invvq.svg"
+    ],
+    "fallbackText": "INVVQ",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "VGAS",
+    "quoteCode": "usVGAS",
+    "name": "VGAS",
+    "subtitle": "VGAS",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/vgas.svg"
+    ],
+    "fallbackText": "VGAS",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "BENF",
+    "quoteCode": "usBENF",
+    "name": "BENF",
+    "subtitle": "BENF",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/benf.svg"
+    ],
+    "fallbackText": "BENF",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "NVDL",
+    "quoteCode": "usNVDL",
+    "name": "2倍做多NVDA",
+    "subtitle": "2倍做多NVDA",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/nvdl.svg"
+    ],
+    "fallbackText": "NVDL",
+    "type": "US"
+  },
+  {
+    "symbol": "ONFO",
+    "quoteCode": "usONFO",
+    "name": "Onfolio Holdings Inc.",
+    "subtitle": "Onfolio Holdings Inc.",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/onfo.svg"
+    ],
+    "fallbackText": "ONFO",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "PLCEQ",
+    "quoteCode": "usPLCEQ",
+    "name": "Children's Place, Inc. (The)",
+    "subtitle": "Children's Place, Inc. (The)",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/plceq.svg"
+    ],
+    "fallbackText": "PLCEQ",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "PARA",
+    "quoteCode": "usPARA",
+    "name": "Parabolic Technologies, Inc.",
+    "subtitle": "Parabolic Technologies, Inc.",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/para.svg"
+    ],
+    "fallbackText": "PARA",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "ICMB",
+    "quoteCode": "usICMB",
+    "name": "Investcorp Credit Management BDC, Inc.",
+    "subtitle": "Investcorp Credit Management BDC, Inc.",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/icmb.svg"
+    ],
+    "fallbackText": "ICMB",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "NXXT",
+    "quoteCode": "usNXXT",
+    "name": "NextNRG Inc.",
+    "subtitle": "NextNRG Inc.",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/nxxt.svg"
+    ],
+    "fallbackText": "NXXT",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "SHFS",
+    "quoteCode": "usSHFS",
+    "name": "SHF Holdings, Inc.",
+    "subtitle": "SHF Holdings, Inc.",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/shfs.svg"
+    ],
+    "fallbackText": "SHFS",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "PEPG",
+    "quoteCode": "usPEPG",
+    "name": "PepGen Inc.",
+    "subtitle": "PepGen Inc.",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/pepg.svg"
+    ],
+    "fallbackText": "PEPG",
     "tracking": false,
     "type": "US"
   }

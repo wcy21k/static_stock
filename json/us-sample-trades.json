@@ -46,6 +46,355 @@
       "platform": "ZA Bank"
     }
   ],
+  "BZAI": [
+    {
+      "type": "buy",
+      "symbol": "BZAI",
+      "price": 0.158,
+      "quantity": 900,
+      "date": "2026-12-15 22:35:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "BZAI",
+      "price": 0.20,
+      "quantity": 900,
+      "date": "2026-12-15 22:42:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "GNLN": [
+    {
+      "type": "buy",
+      "symbol": "GNLN",
+      "price": 1.42,
+      "quantity": 100,
+      "date": "2026-12-11 22:41:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "GNLN",
+      "price": 1.35,
+      "quantity": 100,
+      "date": "2026-12-11 23:54:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "SLNH": [
+    {
+      "type": "buy",
+      "symbol": "SLNH",
+      "price": 0.45,
+      "quantity": 200,
+      "date": "2026-12-11 22:31:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "SLNH",
+      "price": 0.40,
+      "quantity": 200,
+      "date": "2026-12-11 22:40:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "AUID": [
+    {
+      "type": "buy",
+      "symbol": "AUID",
+      "price": 0.46,
+      "quantity": 200,
+      "date": "2026-12-08 22:45:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "AUID",
+      "price": 0.52,
+      "quantity": 200,
+      "date": "2026-12-08 22:48:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "EVRL": [
+    {
+      "type": "buy",
+      "symbol": "EVRL",
+      "price": 1.70,
+      "quantity": 100,
+      "date": "2026-12-04 22:49:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "EVRL",
+      "price": 1.20,
+      "quantity": 100,
+      "date": "2026-12-05 01:11:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "POLA": [
+    {
+      "type": "buy",
+      "symbol": "POLA",
+      "price": 0.37,
+      "quantity": 300,
+      "date": "2026-12-04 22:35:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "POLA",
+      "price": 0.36,
+      "quantity": 300,
+      "date": "2026-12-05 04:59:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "INVVQ": [
+    {
+      "type": "buy",
+      "symbol": "INVVQ",
+      "price": 0.11,
+      "quantity": 1000,
+      "date": "2026-12-03 23:08:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "INVVQ",
+      "price": 0.135,
+      "quantity": 1000,
+      "date": "2026-12-03 23:21:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "VGAS": [
+    {
+      "type": "buy",
+      "symbol": "VGAS",
+      "price": 3.30,
+      "quantity": 50,
+      "date": "2026-12-02 22:37:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "VGAS",
+      "price": 3.00,
+      "quantity": 50,
+      "date": "2026-12-02 23:17:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "BENF": [
+    {
+      "type": "buy",
+      "symbol": "BENF",
+      "price": 0.60,
+      "quantity": 100,
+      "date": "2026-11-24 22:41:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "BENF",
+      "price": 0.64,
+      "quantity": 100,
+      "date": "2026-11-24 23:05:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "NVDL": [
+    {
+      "type": "buy",
+      "symbol": "NVDL",
+      "price": 16.00,
+      "quantity": 7,
+      "date": "2026-11-18 22:44:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "NVDL",
+      "price": 17.50,
+      "quantity": 7,
+      "date": "2026-11-12 23:21:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "ONFO": [
+    {
+      "type": "buy",
+      "symbol": "ONFO",
+      "price": 1.10,
+      "quantity": 300,
+      "date": "2026-11-13 22:46:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "ONFO",
+      "price": 0.40,
+      "quantity": 300,
+      "date": "2026-11-21 05:00:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "PLCEQ": [
+    {
+      "type": "buy",
+      "symbol": "PLCEQ",
+      "price": 0.80,
+      "quantity": 100,
+      "date": "2026-11-12 23:10:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "PLCEQ",
+      "price": 0.90,
+      "quantity": 100,
+      "date": "2026-11-12 23:47:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "PARA": [
+    {
+      "type": "buy",
+      "symbol": "PARA",
+      "price": 0.13,
+      "quantity": 500,
+      "date": "2026-11-12 22:43:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "buy",
+      "symbol": "PARA",
+      "price": 0.10,
+      "quantity": 500,
+      "date": "2026-11-12 23:17:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "PARA",
+      "price": 0.04,
+      "quantity": 1000,
+      "date": "2026-11-20 05:28:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "ICMB": [
+    {
+      "type": "buy",
+      "symbol": "ICMB",
+      "price": 0.99,
+      "quantity": 100,
+      "date": "2026-11-12 22:39:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "ICMB",
+      "price": 1.09,
+      "quantity": 100,
+      "date": "2026-11-12 22:49:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "NXXT": [
+    {
+      "type": "buy",
+      "symbol": "NXXT",
+      "price": 3.17,
+      "quantity": 20,
+      "date": "2026-11-12 02:40:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "NXXT",
+      "price": 1.40,
+      "quantity": 20,
+      "date": "2026-11-12 03:52:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "SHFS": [
+    {
+      "type": "buy",
+      "symbol": "SHFS",
+      "price": 0.032,
+      "quantity": 3000,
+      "date": "2026-11-11 22:39:00",
+      "fee": 0.00,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "SHFS",
+      "price": 0.026,
+      "quantity": 3000,
+      "date": "2026-11-11 23:10:00",
+      "fee": 0.00,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "PEPG": [
+    {
+      "type": "buy",
+      "symbol": "PEPG",
+      "price": 5.30,
+      "quantity": 100,
+      "date": "2026-11-11 00:41:00",
+      "fee": 0.00,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "PEPG",
+      "price": 5.00,
+      "quantity": 100,
+      "date": "2026-11-11 02:34:00",
+      "fee": 0.01,
+      "platform": "Charles Schwab"
+    }
+  ],
   "CRIS": [
     {
       "type": "buy",
@@ -234,6 +583,87 @@
       "price": 1,
       "quantity": 100,
       "date": "2026-10-21 23:00:24",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "buy",
+      "symbol": "OLOX",
+      "price": 0.20,
+      "quantity": 500,
+      "date": "2026-12-10 22:35:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "OLOX",
+      "price": 0.24,
+      "quantity": 500,
+      "date": "2026-12-10 22:44:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "buy",
+      "symbol": "OLOX",
+      "price": 0.24,
+      "quantity": 500,
+      "date": "2026-12-10 23:48:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "OLOX",
+      "price": 0.28,
+      "quantity": 500,
+      "date": "2026-12-11 00:13:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "buy",
+      "symbol": "OLOX",
+      "price": 0.24,
+      "quantity": 500,
+      "date": "2026-12-11 00:45:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "OLOX",
+      "price": 0.25,
+      "quantity": 500,
+      "date": "2026-12-11 02:01:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "buy",
+      "symbol": "OLOX",
+      "price": 0.23,
+      "quantity": 500,
+      "date": "2026-12-11 02:28:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "OLOX",
+      "price": 0.23,
+      "quantity": 500,
+      "date": "2026-12-11 02:56:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "buy",
+      "symbol": "OLOX",
+      "price": 0.38,
+      "quantity": 400,
+      "date": "2026-12-11 23:05:00",
       "fee": 0,
       "platform": "Charles Schwab"
     }
@@ -858,6 +1288,24 @@
       "quantity": 50,
       "date": "2026-10-07 22:18:14",
       "fee": 0.02,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "buy",
+      "symbol": "SNXX",
+      "price": 4.00,
+      "quantity": 50,
+      "date": "2026-11-11 22:29:11",
+      "fee": 0.00,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "SNXX",
+      "price": 4.20,
+      "quantity": 50,
+      "date": "2026-11-11 22:47:00",
+      "fee": 0.00,
       "platform": "Charles Schwab"
     }
   ],
