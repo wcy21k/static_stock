@@ -833,5 +833,17 @@
     "fallbackText": "PEPG",
     "tracking": false,
     "type": "US"
+  },
+  {
+    "symbol": "LIDR",
+    "quoteCode": "usLIDR",
+    "name": "AEye, Inc.",
+    "subtitle": "AEye, Inc.",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/lidr.svg"
+    ],
+    "fallbackText": "LIDR",
+    "tracking": false,
+    "type": "US"
   }
 ]

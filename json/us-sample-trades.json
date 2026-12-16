@@ -46,6 +46,53 @@
       "platform": "ZA Bank"
     }
   ],
+  "LIDR": [
+    {
+      "type": "buy",
+      "symbol": "LIDR",
+      "price": 1.10,
+      "quantity": 100,
+      "date": "2026-12-16 22:33:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "LIDR",
+      "price": 1.22,
+      "quantity": 100,
+      "date": "2026-12-16 22:44:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "buy",
+      "symbol": "LIDR",
+      "price": 1.15,
+      "quantity": 100,
+      "date": "2026-12-16 22:51:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "buy",
+      "symbol": "LIDR",
+      "price": 1.05,
+      "quantity": 150,
+      "date": "2026-12-16 22:57:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "LIDR",
+      "price": 1.14,
+      "quantity": 250,
+      "date": "2026-12-16 23:14:00",
+      "fee": 0.01,
+      "platform": "Charles Schwab"
+    }
+  ],
   "BZAI": [
     {
       "type": "buy",
