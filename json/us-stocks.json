@@ -44,6 +44,7 @@
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/direxion.svg"
     ],
     "fallbackText": "ANTO",
+    "tracking": false,
     "type": "US"
   },
   {
@@ -53,6 +54,7 @@
     "subtitle": "2倍做空ANT",
     "logoUrls": [],
     "fallbackText": "ANDD",
+    "tracking": false,
     "type": "US"
   },
   {
@@ -90,6 +92,7 @@
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/2x_mu.svg"
     ],
     "fallbackText": "MUU",
+    "tracking": false,
     "type": "US"
   },
   {
@@ -118,6 +121,7 @@
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/2x_sndk.svg"
     ],
     "fallbackText": "SNXX",
+    "tracking": false,
     "type": "US"
   },
   {
@@ -129,6 +133,7 @@
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/2x_sndk.svg"
     ],
     "fallbackText": "SNDQ",
+    "tracking": false,
     "type": "US"
   },
   {
@@ -198,6 +203,7 @@
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/DAMD.svg"
     ],
     "fallbackText": "DAMD",
+    "tracking": false,
     "type": "US"
   },
   {
@@ -223,6 +229,7 @@
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/2x_sndk.svg"
     ],
     "fallbackText": "LITX",
+    "tracking": false,
     "type": "US"
   },
   
@@ -274,6 +281,7 @@
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/2x_mu.svg"
     ],
     "fallbackText": "SOXL",
+    "tracking": false,
     "type": "US"
   },
   {
@@ -285,6 +293,7 @@
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/2x_mu.svg"
     ],
     "fallbackText": "SOXS",
+    "tracking": false,
     "type": "US"
   },
   {
@@ -335,6 +344,7 @@
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/nvdl.svg"
     ],
     "fallbackText": "NVDL",
+    "tracking": false,
     "type": "US"
   },
   {
@@ -346,6 +356,7 @@
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/nvdl.svg"
     ],
     "fallbackText": "NVD",
+    "tracking": false,
     "type": "US"
   },
   {
@@ -843,6 +854,30 @@
       "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/lidr.svg"
     ],
     "fallbackText": "LIDR",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "LVWR",
+    "quoteCode": "usLVWR",
+    "name": "LiveWire Group, Inc.",
+    "subtitle": "LiveWire Group, Inc.",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/lvwr.svg"
+    ],
+    "fallbackText": "LVWR",
+    "tracking": false,
+    "type": "US"
+  },
+  {
+    "symbol": "SRFM",
+    "quoteCode": "usSRFM",
+    "name": "Surf Air Mobility, Inc.",
+    "subtitle": "Surf Air Mobility, Inc.",
+    "logoUrls": [
+      "https://cdn.jsdelivr.net/gh/wcy21k/static_fund@main/images/srfm.svg"
+    ],
+    "fallbackText": "SRFM",
     "tracking": false,
     "type": "US"
   }

@@ -46,6 +46,64 @@
       "platform": "ZA Bank"
     }
   ],
+  "SRFM": [
+    {
+      "type": "buy",
+      "symbol": "SRFM",
+      "price": 0.55,
+      "quantity": 400,
+      "date": "2026-12-22 22:53:00",
+      "fee": 0.00,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "SRFM",
+      "price": 0.575,
+      "quantity": 400,
+      "date": "2026-12-22 23:05:00",
+      "fee": 0.00,
+      "platform": "Charles Schwab"
+    }
+  ],
+  "LVWR": [
+    {
+      "type": "buy",
+      "symbol": "LVWR",
+      "price": 0.30,
+      "quantity": 500,
+      "date": "2026-12-17 22:46:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "buy",
+      "symbol": "LVWR",
+      "price": 0.28,
+      "quantity": 540,
+      "date": "2026-12-17 22:54:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "buy",
+      "symbol": "LVWR",
+      "price": 0.25,
+      "quantity": 7,
+      "date": "2026-12-18 00:14:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "LVWR",
+      "price": 0.22,
+      "quantity": 1047,
+      "date": "2026-12-19 03:20:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    }
+  ],
   "LIDR": [
     {
       "type": "buy",
@@ -289,6 +347,24 @@
       "price": 17.50,
       "quantity": 7,
       "date": "2026-11-23 23:21:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "buy",
+      "symbol": "NVDL",
+      "price": 11.75,
+      "quantity": 19,
+      "date": "2026-12-21 22:39:00",
+      "fee": 0,
+      "platform": "Charles Schwab"
+    },
+    {
+      "type": "sell",
+      "symbol": "NVDL",
+      "price": 17.5802,
+      "quantity": 19,
+      "date": "2026-12-21 22:56:00",
       "fee": 0,
       "platform": "Charles Schwab"
     }
