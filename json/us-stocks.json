@@ -33,7 +33,8 @@
     "bullBearETFs": [
       "ANTO",
       "ANDD"
-    ]
+    ],
+    "showBullBearETFs": false
   },
   {
     "symbol": "ANTO",
@@ -81,7 +82,8 @@
     "type": "US",
     "bullBearETFs": [
       "MUU"
-    ]
+    ],
+    "showBullBearETFs": false
   },
   {
     "symbol": "MUU",
@@ -110,7 +112,8 @@
     "bullBearETFs": [
       "SNXX",
       "SNDQ"
-    ]
+    ],
+    "showBullBearETFs": false
   },
   {
     "symbol": "SNXX",
@@ -192,7 +195,8 @@
     "type": "US",
     "bullBearETFs": [
       "DAMD"
-    ]
+    ],
+    "showBullBearETFs": false
   },
   {
     "symbol": "DAMD",
@@ -218,7 +222,8 @@
     "type": "US",
     "bullBearETFs": [
       "LITX"
-    ]
+    ],
+    "showBullBearETFs": false
   },
   {
     "symbol": "LITX",
@@ -270,7 +275,8 @@
     "bullBearETFs": [
       "SOXL",
       "SOXS"
-    ]
+    ],
+    "showBullBearETFs": false
   },
   {
     "symbol": "SOXL",
@@ -329,11 +335,12 @@
       "https://logo.clearbit.com/nvidia.com"
     ],
     "fallbackText": "NVDA",
+    "type": "US",
     "bullBearETFs": [
       "NVDL",
       "NVD"
     ],
-    "type": "US"
+    "showBullBearETFs": false
   },
   {
     "symbol": "NVDL",
